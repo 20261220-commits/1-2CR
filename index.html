@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Card Siege</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <header id="topbar">
+      <h1>CARD <span>SIEGE</span></h1>
+      <div id="timer">3:00</div>
+      <div id="status" class="hidden"></div>
+    </header>
+
+    <div id="board-wrap">
+      <canvas id="board" width="480" height="720"></canvas>
+    </div>
+
+    <footer id="hud">
+      <div id="elixir-row">
+        <div class="elixir-label">엘릭서</div>
+        <div id="elixir-bar"><div id="elixir-fill"></div><span id="elixir-count">5</span></div>
+      </div>
+      <div id="hand"></div>
+    </footer>
+  </div>
+
+  <div id="overlay" class="hidden">
+    <div id="overlay-card">
+      <h2 id="overlay-title">승리!</h2>
+      <p id="overlay-sub">적의 킹 타워를 파괴했습니다.</p>
+      <button id="restart-btn">다시 시작</button>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+{
+  "name": "card-siege",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "forwardPorts": [8080],
+  "portsAttributes": {
+    "8080": { "label": "Card Siege", "onAutoForward": "openPreview" }
+  },
+  "postAttachCommand": "python3 -m http.server 8080"
+}
